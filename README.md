@@ -84,7 +84,7 @@ A tool built with Streamlit, Deep Agents, and DeepSeek to extract and classify t
 - Upload Excel questionnaires (.xlsx / .xlsm).
 - Extract non-empty text responses from Q6, Q7 experience details, Q8 experience details, Q9, and Q10.
 - Generate AI classifications and explanations based on predefined classification rules.
-- - Display response counts, player counts, and a bar chart of category statistics.
+- Display response counts, player counts, and a bar chart of category statistics.
 - Filter responses by category and view original player quotes.
 - Download PDF reports and filtered CSV files.
 - Save completed results and resume interrupted analyses.
