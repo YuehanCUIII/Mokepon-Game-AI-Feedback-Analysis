@@ -1,0 +1,16 @@
+# API keys and local configuration
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+
+# Generated analysis data
+batches/
+
+# macOS
+.DS_Store
